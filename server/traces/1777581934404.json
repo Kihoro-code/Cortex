@@ -1,0 +1,66 @@
+{
+  "taskId": "1777581934404",
+  "createdAt": 1777582836139,
+  "events": [
+    {
+      "id": "te-1777581934404-0001",
+      "sessionId": "1777581934404",
+      "timestamp": 1777582836140,
+      "event": "task.started",
+      "data": {
+        "prompt": "Now create the app directory"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1777581934404-0002",
+      "sessionId": "1777581934404",
+      "timestamp": 1777582838104,
+      "event": "agent.router.completed",
+      "data": {
+        "messages": 1,
+        "toolCalls": 1
+      },
+      "agentId": "router",
+      "duration": 1964,
+      "tokens": 801,
+      "status": "success"
+    },
+    {
+      "id": "te-1777581934404-0003",
+      "sessionId": "1777581934404",
+      "timestamp": 1777582838105,
+      "event": "tool.route_decision",
+      "data": {
+        "input": {
+          "prompt": "Now create the app directory"
+        },
+        "output": "coder"
+      },
+      "agentId": "router",
+      "duration": 12,
+      "status": "success"
+    },
+    {
+      "id": "te-1777581934404-0004",
+      "sessionId": "1777581934404",
+      "timestamp": 1777582840202,
+      "event": "task.cancelled",
+      "data": {},
+      "status": "warning"
+    }
+  ],
+  "summary": {
+    "taskId": "1777581934404",
+    "startTime": 1777582836139,
+    "endTime": 1777582840203,
+    "totalDuration": 4064,
+    "totalTokens": 122328,
+    "agentsUsed": [
+      "router"
+    ],
+    "toolsCalled": 1,
+    "errors": 0,
+    "eventCount": 4
+  }
+}

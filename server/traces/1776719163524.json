@@ -1,0 +1,55 @@
+{
+  "taskId": "1776719163524",
+  "createdAt": 1776719163529,
+  "events": [
+    {
+      "id": "te-1776719163524-0001",
+      "sessionId": "1776719163524",
+      "timestamp": 1776719163530,
+      "event": "task.started",
+      "data": {
+        "prompt": "Create a habit tracker app"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1776719163524-0002",
+      "sessionId": "1776719163524",
+      "timestamp": 1776719178775,
+      "event": "agent.router.completed",
+      "data": {
+        "messages": 1,
+        "toolCalls": 1
+      },
+      "agentId": "router",
+      "duration": 15243,
+      "tokens": 0,
+      "status": "success"
+    },
+    {
+      "id": "te-1776719163524-0003",
+      "sessionId": "1776719163524",
+      "timestamp": 1776719178777,
+      "event": "tool.route_decision",
+      "data": {
+        "input": {
+          "prompt": "Create a habit tracker app"
+        },
+        "output": "coder"
+      },
+      "agentId": "router",
+      "duration": 12,
+      "status": "success"
+    },
+    {
+      "id": "te-1776719163524-0004",
+      "sessionId": "1776719163524",
+      "timestamp": 1776719192541,
+      "event": "task.error",
+      "data": {
+        "error": "Error: 429 Provider returned error\n\nTroubleshooting URL: https://docs.langchain.com/oss/javascript/langchain/errors/MODEL_RATE_LIMIT/\n"
+      },
+      "status": "error"
+    }
+  ]
+}

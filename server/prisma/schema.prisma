@@ -1,0 +1,149 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Config {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Thread {
+  id        String   @id @default(cuid())
+  title     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  state     String?  // JSON stringified state for LangGraph checkpoints
+}
+
+// ─── Phase 2: Persistent Memory ────────────────────────────────────────────
+
+model Session {
+  id          String   @id @default(cuid())
+  title       String
+  status      String   @default("active")  // active | completed | archived
+  projectPath String?
+  messages    Json     @default("[]")      // JSON array of chat messages
+  toolCalls   Json     @default("[]")      // JSON array of tool calls
+  tokens      Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  memories MemoryEntry[]
+  plans    Plan[]
+}
+
+model MemoryEntry {
+  id        String   @id @default(cuid())
+  layer     String                      // working | episodic | semantic | personal
+  content   String
+  embedding Json?                       // Float32Array stored as JSON
+  tags      String[] @default([])
+  salience  Float    @default(1.0)      // Decays over time (0.0-1.0)
+  metadata  Json     @default("{}")     // Source info, context, etc.
+  sessionId String?
+  session   Session? @relation(fields: [sessionId], references: [id])
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([layer])
+  @@index([sessionId])
+}
+
+model Lesson {
+  id        String   @id @default(cuid())
+  content   String
+  status    String   @default("candidate")  // candidate | accepted | rejected
+  rationale String?
+  source    String?                        // Which dream cycle generated this
+  tags      String[] @default([])
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status])
+}
+
+// ─── Phase 4: RAG / Knowledge Base ─────────────────────────────────────────
+
+model Document {
+  id        String   @id @default(cuid())
+  filename  String
+  mimeType  String
+  size      Int
+  status    String   @default("processing")  // processing | ready | error
+  error     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  chunks DocumentChunk[]
+}
+
+model DocumentChunk {
+  id          String   @id @default(cuid())
+  documentId  String
+  document    Document @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  content     String
+  chunkIndex  Int
+  embeddingId String?  // Qdrant point ID
+
+  @@index([documentId])
+}
+
+// ─── Phase 5: Subagent Execution ───────────────────────────────────────────
+
+model Plan {
+  id        String   @id @default(cuid())
+  sessionId String?
+  session   Session? @relation(fields: [sessionId], references: [id])
+  prompt    String
+  status    String   @default("draft")  // draft | approved | executing | done | failed
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  tasks PlanTask[]
+
+  @@index([sessionId])
+}
+
+model PlanTask {
+  id           String   @id @default(cuid())
+  planId       String
+  plan         Plan     @relation(fields: [planId], references: [id], onDelete: Cascade)
+  title        String
+  description  String
+  status       String   @default("pending")  // pending | running | review | done | failed
+  order        Int      @default(0)
+  agentId      String?                       // Which agent is assigned
+  result       Json?                         // Agent output
+  reviewPass1  Boolean?                      // Stage 1: spec compliance
+  reviewPass2  Boolean?                      // Stage 2: code quality
+  reviewNotes  String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([planId])
+}
+
+// ─── Phase 6: Scheduling ───────────────────────────────────────────────────
+
+model ScheduledTask {
+  id              String    @id @default(cuid())
+  name            String
+  cronExpression  String
+  prompt          String
+  agentId         String?
+  enabled         Boolean   @default(true)
+  lastRun         DateTime?
+  nextRun         DateTime?
+  lastStatus      String?   // success | error
+  lastError       String?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+}

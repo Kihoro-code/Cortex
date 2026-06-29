@@ -1,0 +1,66 @@
+{
+  "taskId": "1777584014064",
+  "createdAt": 1777840324580,
+  "events": [
+    {
+      "id": "te-1777584014064-0001",
+      "sessionId": "1777584014064",
+      "timestamp": 1777840324581,
+      "event": "task.started",
+      "data": {
+        "prompt": "Analyse the spec.md and create the app"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1777584014064-0002",
+      "sessionId": "1777584014064",
+      "timestamp": 1777840326742,
+      "event": "agent.router.completed",
+      "data": {
+        "messages": 1,
+        "toolCalls": 1
+      },
+      "agentId": "router",
+      "duration": 2160,
+      "tokens": 614,
+      "status": "success"
+    },
+    {
+      "id": "te-1777584014064-0003",
+      "sessionId": "1777584014064",
+      "timestamp": 1777840326743,
+      "event": "tool.route_decision",
+      "data": {
+        "input": {
+          "prompt": "Analyse the spec.md and create the app"
+        },
+        "output": "researcher"
+      },
+      "agentId": "router",
+      "duration": 12,
+      "status": "success"
+    },
+    {
+      "id": "te-1777584014064-0004",
+      "sessionId": "1777584014064",
+      "timestamp": 1777840397667,
+      "event": "task.cancelled",
+      "data": {},
+      "status": "warning"
+    }
+  ],
+  "summary": {
+    "taskId": "1777584014064",
+    "startTime": 1777840324580,
+    "endTime": 1777840397727,
+    "totalDuration": 73147,
+    "totalTokens": 179179,
+    "agentsUsed": [
+      "router"
+    ],
+    "toolsCalled": 1,
+    "errors": 0,
+    "eventCount": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "taskId": "1776883816961",
+  "createdAt": 1776883816965,
+  "events": [
+    {
+      "id": "te-1776883816961-0001",
+      "sessionId": "1776883816961",
+      "timestamp": 1776883816967,
+      "event": "task.started",
+      "data": {
+        "prompt": "Creat a habit tracker that has friends adding option it will be deployed on vercel"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1776883816961-0002",
+      "sessionId": "1776883816961",
+      "timestamp": 1776883817081,
+      "event": "task.error",
+      "data": {
+        "error": "Error: No active API providers found. Please ensure at least one provider is enabled and configured with an API key in Settings."
+      },
+      "status": "error"
+    }
+  ],
+  "summary": {
+    "taskId": "1776883816961",
+    "startTime": 1776883816965,
+    "endTime": 1776883817088,
+    "totalDuration": 123,
+    "totalTokens": 0,
+    "agentsUsed": [],
+    "toolsCalled": 0,
+    "errors": 1,
+    "eventCount": 2
+  }
+}

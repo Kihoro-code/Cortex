@@ -1,0 +1,66 @@
+{
+  "taskId": "1776720736270",
+  "createdAt": 1776720916589,
+  "events": [
+    {
+      "id": "te-1776720736270-0001",
+      "sessionId": "1776720736270",
+      "timestamp": 1776720916591,
+      "event": "task.started",
+      "data": {
+        "prompt": "Complete the plan"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1776720736270-0002",
+      "sessionId": "1776720736270",
+      "timestamp": 1776720921905,
+      "event": "agent.router.completed",
+      "data": {
+        "messages": 1,
+        "toolCalls": 1
+      },
+      "agentId": "router",
+      "duration": 5312,
+      "tokens": 564,
+      "status": "success"
+    },
+    {
+      "id": "te-1776720736270-0003",
+      "sessionId": "1776720736270",
+      "timestamp": 1776720921907,
+      "event": "tool.route_decision",
+      "data": {
+        "input": {
+          "prompt": "Complete the plan"
+        },
+        "output": "planner"
+      },
+      "agentId": "router",
+      "duration": 12,
+      "status": "success"
+    },
+    {
+      "id": "te-1776720736270-0004",
+      "sessionId": "1776720736270",
+      "timestamp": 1776720928342,
+      "event": "task.cancelled",
+      "data": {},
+      "status": "warning"
+    }
+  ],
+  "summary": {
+    "taskId": "1776720736270",
+    "startTime": 1776720916589,
+    "endTime": 1776720928342,
+    "totalDuration": 11753,
+    "totalTokens": 47481,
+    "agentsUsed": [
+      "router"
+    ],
+    "toolsCalled": 1,
+    "errors": 0,
+    "eventCount": 4
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "taskId": "1776718898695",
+  "createdAt": 1776718990490,
+  "events": [
+    {
+      "id": "te-1776718898695-0001",
+      "sessionId": "1776718898695",
+      "timestamp": 1776718990492,
+      "event": "coordinator.started",
+      "data": {
+        "prompt": "Create a simple habit tracker app"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1776718898695-0002",
+      "sessionId": "1776718898695",
+      "timestamp": 1776718991519,
+      "event": "coordinator.worker.failed",
+      "data": {
+        "description": "Create a simple habit tracker app",
+        "toolCallCount": 1
+      },
+      "agentId": "coder",
+      "workerId": "LcCiKoTd",
+      "duration": 657,
+      "tokens": 0,
+      "status": "error"
+    },
+    {
+      "id": "te-1776718898695-0003",
+      "sessionId": "1776718898695",
+      "timestamp": 1776718991519,
+      "event": "coordinator.complete",
+      "data": {
+        "synthesis": "All workers failed to produce results."
+      },
+      "duration": 1029,
+      "tokens": 0,
+      "status": "success"
+    }
+  ],
+  "summary": {
+    "taskId": "1776718898695",
+    "startTime": 1776718990490,
+    "endTime": 1776718991524,
+    "totalDuration": 1034,
+    "totalTokens": 0,
+    "agentsUsed": [
+      "coder"
+    ],
+    "toolsCalled": 0,
+    "errors": 1,
+    "eventCount": 3
+  }
+}

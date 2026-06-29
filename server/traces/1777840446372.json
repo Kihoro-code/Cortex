@@ -1,0 +1,297 @@
+{
+  "taskId": "1777840446372",
+  "createdAt": 1777840614804,
+  "events": [
+    {
+      "id": "te-1777840446372-0001",
+      "sessionId": "1777840446372",
+      "timestamp": 1777840614804,
+      "event": "task.started",
+      "data": {
+        "prompt": "Everything is correct i just need it to be deployable on vercel after that start implementation"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1777840446372-0002",
+      "sessionId": "1777840446372",
+      "timestamp": 1777840616551,
+      "event": "agent.router.completed",
+      "data": {
+        "messages": 1,
+        "toolCalls": 1
+      },
+      "agentId": "router",
+      "duration": 1746,
+      "tokens": 4287,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0003",
+      "sessionId": "1777840446372",
+      "timestamp": 1777840616552,
+      "event": "tool.route_decision",
+      "data": {
+        "input": {
+          "prompt": "Everything is correct i just need it to be deployable on vercel after that start implementation"
+        },
+        "output": "coder"
+      },
+      "agentId": "router",
+      "duration": 12,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0004",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075310,
+      "event": "agent.coder.completed",
+      "data": {
+        "messages": 42,
+        "toolCalls": 15
+      },
+      "agentId": "coder",
+      "duration": 460460,
+      "tokens": 61303,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0005",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075341,
+      "event": "tool.list_allowed_directories",
+      "data": {
+        "input": {},
+        "output": "[{\"type\":\"text\",\"text\":\"Allowed directories:\\n/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex\"}]"
+      },
+      "agentId": "coder",
+      "duration": 5,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0006",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075342,
+      "event": "tool.directory_tree",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex"
+        },
+        "output": "Error: McpError: MCP error -32001: Request timed out"
+      },
+      "agentId": "coder",
+      "duration": 60038,
+      "status": "error"
+    },
+    {
+      "id": "te-1777840446372-0007",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075351,
+      "event": "tool.list_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex"
+        },
+        "output": "Error: McpError: MCP error -32001: Request timed out"
+      },
+      "agentId": "coder",
+      "duration": 60056,
+      "status": "error"
+    },
+    {
+      "id": "te-1777840446372-0008",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075356,
+      "event": "tool.search_files",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex",
+          "pattern": "*"
+        },
+        "output": "Error: McpError: MCP error -32001: Request timed out"
+      },
+      "agentId": "coder",
+      "duration": 60486,
+      "status": "error"
+    },
+    {
+      "id": "te-1777840446372-0009",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075358,
+      "event": "tool.read_file",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/package.json"
+        },
+        "output": "Error: McpError: MCP error -32001: Request timed out"
+      },
+      "agentId": "coder",
+      "duration": 60098,
+      "status": "error"
+    },
+    {
+      "id": "te-1777840446372-0010",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075358,
+      "event": "tool.list_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode"
+        },
+        "output": "Error: McpError: MCP error -32001: Request timed out"
+      },
+      "agentId": "coder",
+      "duration": 60019,
+      "status": "error"
+    },
+    {
+      "id": "te-1777840446372-0011",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075359,
+      "event": "tool.list_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents"
+        },
+        "output": "Error: McpError: MCP error -32001: Request timed out"
+      },
+      "agentId": "coder",
+      "duration": 60124,
+      "status": "error"
+    },
+    {
+      "id": "te-1777840446372-0012",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075360,
+      "event": "tool.get_file_info",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"size: 992\\ncreated: Tue Apr 14 2026 14:38:07 GMT+0530 (India Standard Time)\\nmodified: Mon May 04 2026 02:03:37 GMT+0530 (India Standard Time)\\naccessed: Mon May 04 2026 02:03:37 GMT+0530 (India Standard Time)\\nisDirectory: true\\nisFile: false\\npermissions: 755\"}]"
+      },
+      "agentId": "coder",
+      "duration": 40401,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0013",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075365,
+      "event": "tool.list_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"[FILE] .DS_Store\\n[FILE] .gitignore\\n[FILE] AGENT-ARCHTECTURE.svg\\n[FILE] README.md\\n[DIR] References\\n[FILE] Untitled-1.svg\\n[FILE] agent-architecture.md\\n[FILE] agent_architecture.png\\n[DIR] agents\\n[FILE] conclusion.md\\n[FILE] config-backup.json\\n[FILE] config.example.json"
+      },
+      "agentId": "coder",
+      "duration": 136,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0014",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075367,
+      "event": "tool.read_text_file",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/package.json"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"{\\n  \\\"name\\\": \\\"cortex-monorepo\\\",\\n  \\\"version\\\": \\\"1.0.0\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev:server\\\": \\\"cd server && npm run dev\\\",\\n    \\\"dev:dashboard\\\": \\\"cd dashboard && npm run dev\\\",\\n    \\\"dev\\\": \\\"concurrently \\\\\\\"npm run dev:server\\\\\\\" \\\\\\\"npm run dev:dashboard\\\\\\\"\\\""
+      },
+      "agentId": "coder",
+      "duration": 117,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0015",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075368,
+      "event": "tool.list_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/server"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"[FILE] .DS_Store\\n[FILE] .env\\n[FILE] .gitignore\\n[FILE] Dockerfile\\n[DIR] agents\\n[FILE] dev.db\\n[DIR] dist\\n[DIR] node_modules\\n[FILE] package-lock.json\\n[FILE] package.json\\n[DIR] prisma\\n[FILE] prisma.config.ts\\n[DIR] src\\n[FILE] test.ts\\n[DIR] text-to-spec\\n[DIR] todo-ap"
+      },
+      "agentId": "coder",
+      "duration": 125,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0016",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075369,
+      "event": "tool.list_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/dashboard"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"[FILE] .DS_Store\\n[FILE] ATTRIBUTIONS.md\\n[FILE] README.md\\n[DIR] dist\\n[DIR] guidelines\\n[FILE] index.html\\n[DIR] node_modules\\n[FILE] package-lock.json\\n[FILE] package.json\\n[FILE] pnpm-lock.yaml\\n[FILE] postcss.config.mjs\\n[DIR] src\\n[FILE] vite.config.ts\"}]"
+      },
+      "agentId": "coder",
+      "duration": 37,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0017",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075370,
+      "event": "tool.read_text_file",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/dashboard/package.json"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"{\\n  \\\"name\\\": \\\"@figma/my-make-file\\\",\\n  \\\"private\\\": true,\\n  \\\"version\\\": \\\"0.0.1\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"scripts\\\": {\\n    \\\"build\\\": \\\"vite build\\\",\\n    \\\"dev\\\": \\\"vite\\\"\\n  },\\n  \\\"dependencies\\\": {\\n    \\\"@emotion/react\\\": \\\"11.14.0\\\",\\n    \\\"@emotion/styled"
+      },
+      "agentId": "coder",
+      "duration": 52,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0018",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075371,
+      "event": "tool.read_text_file",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/server/package.json"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"{\\n  \\\"name\\\": \\\"cortex-server\\\",\\n  \\\"version\\\": \\\"1.0.0\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev\\\": \\\"tsx src/index.ts\\\",\\n    \\\"build\\\": \\\"tsc\\\",\\n    \\\"start\\\": \\\"node dist/index.js\\\"\\n  },\\n  \\\"dependencies\\\": {\\n    \\\"@langchain/core\\\": \\\"^1.1.39\\\",\\n   "
+      },
+      "agentId": "coder",
+      "duration": 17,
+      "status": "success"
+    },
+    {
+      "id": "te-1777840446372-0019",
+      "sessionId": "1777840446372",
+      "timestamp": 1777841075376,
+      "event": "tool.read_text_file",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/dashboard/vite.config.ts"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"import { defineConfig } from 'vite'\\nimport path from 'path'\\nimport tailwindcss from '@tailwindcss/vite'\\nimport react from '@vitejs/plugin-react'\\n\\n\\nfunction figmaAssetResolver() {\\n  return {\\n    name: 'figma-asset-resolver',\\n    resolveId(id) {\\n      if (id.startsWit"
+      },
+      "agentId": "coder",
+      "duration": 25,
+      "status": "success"
+    }
+  ],
+  "summary": {
+    "taskId": "1777840446372",
+    "startTime": 1777840614804,
+    "endTime": 1777841075406,
+    "totalDuration": 460602,
+    "totalTokens": 74799,
+    "agentsUsed": [
+      "router",
+      "coder"
+    ],
+    "toolsCalled": 16,
+    "errors": 6,
+    "eventCount": 19
+  }
+}

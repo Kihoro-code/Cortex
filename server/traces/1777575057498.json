@@ -1,0 +1,256 @@
+{
+  "taskId": "1777575057498",
+  "createdAt": 1777575057505,
+  "events": [
+    {
+      "id": "te-1777575057498-0001",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575057507,
+      "event": "task.started",
+      "data": {
+        "prompt": "Build a to do app that has an option to add other friends it needs to have beautiful ui and need to work on vercel"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1777575057498-0002",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575077017,
+      "event": "agent.router.completed",
+      "data": {
+        "messages": 1,
+        "toolCalls": 1
+      },
+      "agentId": "router",
+      "duration": 19506,
+      "tokens": 0,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0003",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575077017,
+      "event": "tool.route_decision",
+      "data": {
+        "input": {
+          "prompt": "Build a to do app that has an option to add other friends it needs to have beautiful ui and need to "
+        },
+        "output": "coder"
+      },
+      "agentId": "router",
+      "duration": 12,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0004",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146727,
+      "event": "agent.coder.completed",
+      "data": {
+        "messages": 13,
+        "toolCalls": 12
+      },
+      "agentId": "coder",
+      "duration": 89217,
+      "tokens": 72886,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0005",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146729,
+      "event": "tool.list_allowed_directories",
+      "data": {
+        "input": {},
+        "output": "[{\"type\":\"text\",\"text\":\"Allowed directories:\\n/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex\"}]"
+      },
+      "agentId": "coder",
+      "duration": 10,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0006",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146730,
+      "event": "tool.list_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"[FILE] .DS_Store\\n[FILE] .gitignore\\n[FILE] AGENT-ARCHTECTURE.svg\\n[FILE] README.md\\n[DIR] References\\n[FILE] Untitled-1.svg\\n[FILE] agent-architecture.md\\n[FILE] agent_architecture.png\\n[DIR] agents\\n[FILE] conclusion.md\\n[FILE] config-backup.json\\n[FILE] config.example.json"
+      },
+      "agentId": "coder",
+      "duration": 7,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0007",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146730,
+      "event": "tool.read_text_file",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/package.json"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"{\\n  \\\"name\\\": \\\"cortex-monorepo\\\",\\n  \\\"version\\\": \\\"1.0.0\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev:server\\\": \\\"cd server && npm run dev\\\",\\n    \\\"dev:dashboard\\\": \\\"cd dashboard && npm run dev\\\",\\n    \\\"dev\\\": \\\"concurrently \\\\\\\"npm run dev:server\\\\\\\" \\\\\\\"npm run dev:dashboard\\\\\\\"\\\""
+      },
+      "agentId": "coder",
+      "duration": 7,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0008",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146731,
+      "event": "tool.list_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/dashboard"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"[FILE] .DS_Store\\n[FILE] ATTRIBUTIONS.md\\n[FILE] README.md\\n[DIR] dist\\n[DIR] guidelines\\n[FILE] index.html\\n[DIR] node_modules\\n[FILE] package-lock.json\\n[FILE] package.json\\n[FILE] pnpm-lock.yaml\\n[FILE] postcss.config.mjs\\n[DIR] src\\n[FILE] vite.config.ts\"}]"
+      },
+      "agentId": "coder",
+      "duration": 4,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0009",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146731,
+      "event": "tool.read_text_file",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/dashboard/package.json"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"{\\n  \\\"name\\\": \\\"@figma/my-make-file\\\",\\n  \\\"private\\\": true,\\n  \\\"version\\\": \\\"0.0.1\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"scripts\\\": {\\n    \\\"build\\\": \\\"vite build\\\",\\n    \\\"dev\\\": \\\"vite\\\"\\n  },\\n  \\\"dependencies\\\": {\\n    \\\"@emotion/react\\\": \\\"11.14.0\\\",\\n    \\\"@emotion/styled"
+      },
+      "agentId": "coder",
+      "duration": 6,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0010",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146732,
+      "event": "tool.create_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"Successfully created directory /Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app\"}]"
+      },
+      "agentId": "coder",
+      "duration": 10177,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0011",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146733,
+      "event": "tool.write_file",
+      "data": {
+        "input": {
+          "content": "{\n  \"name\": \"todo-app\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"dev\": \"vite\",\n    \"build\": \"tsc -b && vite build\",\n    \"preview\": \"vite preview\"\n  },\n  \"dependencies\": {\n    \"react\": \"^18.3.1\",\n    \"react-dom\": \"^18.3.1\",\n    \"framer-motion\": \"^11.18.2\",\n    \"lucide-react\": \"^0.468.0\",\n    \"clsx\": \"^2.1.1\",\n    \"tailwind-merge\": \"^2.6.0\"\n  },\n  \"devDependencies\": {\n    \"@types/react\": \"^18.3.18\",\n    \"@types/react-dom\": \"^18.3.5\",\n    \"@vitejs/plugin-react\": \"^4.3.4\",\n    \"typescript\": \"~5.6.2\",\n    \"vite\": \"^6.0.5\",\n    \"autoprefixer\": \"^10.4.20\",\n    \"postcss\": \"^8.4.49\",\n    \"tailwindcss\": \"^3.4.17\"\n  }\n}",
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/package.json"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"Successfully wrote to /Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/package.json\"}]"
+      },
+      "agentId": "coder",
+      "duration": 2092,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0012",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146734,
+      "event": "tool.write_file",
+      "data": {
+        "input": {
+          "content": "import { defineConfig } from 'vite'\nimport react from '@vitejs/plugin-react'\nimport tailwindcss from '@tailwindcss/vite'\n\nexport default defineConfig({\n  plugins: [react(), tailwindcss()],\n  server: {\n    host: true,\n    port: 5173\n  }\n})",
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/vite.config.ts"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"Successfully wrote to /Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/vite.config.ts\"}]"
+      },
+      "agentId": "coder",
+      "duration": 4998,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0013",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146735,
+      "event": "tool.write_file",
+      "data": {
+        "input": {
+          "content": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2020\",\n    \"useDefineForClassFields\": true,\n    \"lib\": [\"ES2020\", \"DOM\", \"DOM.Iterable\"],\n    \"module\": \"ESNext\",\n    \"skipLibCheck\": true,\n    \"moduleResolution\": \"bundler\",\n    \"allowImportingTsExtensions\": true,\n    \"resolveJsonModule\": true,\n    \"isolatedModules\": true,\n    \"noEmit\": true,\n    \"jsx\": \"react-jsx\",\n    \"strict\": true,\n    \"noUnusedLocals\": true,\n    \"noUnusedParameters\": true,\n    \"noFallthroughCasesInSwitch\": true,\n    \"baseUrl\": \".\",\n    \"paths\": {\n      \"@/*\": [\"./src/*\"]\n    }\n  },\n  \"include\": [\"src\"],\n  \"references\": [{ \"path\": \"./tsconfig.node.json\" }]\n}",
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/tsconfig.json"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"Successfully wrote to /Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/tsconfig.json\"}]"
+      },
+      "agentId": "coder",
+      "duration": 1524,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0014",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146735,
+      "event": "tool.write_file",
+      "data": {
+        "input": {
+          "content": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"lib\": [\"ES2023\"],\n    \"module\": \"ESNext\",\n    \"skipLibCheck\": true,\n    \"moduleResolution\": \"bundler\",\n    \"allowImportingTsExtensions\": true,\n    \"resolveJsonModule\": true,\n    \"isolatedModules\": true,\n    \"noEmit\": true,\n    \"strict\": true,\n    \"noUnusedLocals\": true,\n    \"noUnusedParameters\": true,\n    \"noFallthroughCasesInSwitch\": true\n  },\n  \"include\": [\"vite.config.ts\"]\n}",
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/tsconfig.node.json"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"Successfully wrote to /Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/tsconfig.node.json\"}]"
+      },
+      "agentId": "coder",
+      "duration": 3613,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0015",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146735,
+      "event": "tool.write_file",
+      "data": {
+        "input": {
+          "content": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Todo App - Collaborate & Get Things Done</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <link href=\"https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:wght@400;500;600;700&display=swap\" rel=\"stylesheet\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script type=\"module\" src=\"/src/main.tsx\"></script>\n  </body>\n</html>",
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/index.html"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"Successfully wrote to /Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/index.html\"}]"
+      },
+      "agentId": "coder",
+      "duration": 638,
+      "status": "success"
+    },
+    {
+      "id": "te-1777575057498-0016",
+      "sessionId": "1777575057498",
+      "timestamp": 1777575146736,
+      "event": "tool.create_directory",
+      "data": {
+        "input": {
+          "path": "/Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/src"
+        },
+        "output": "[{\"type\":\"text\",\"text\":\"Successfully created directory /Users/adityadhikale/Documents/Timepass-OpenCode/Cortex/todo-app/src\"}]"
+      },
+      "agentId": "coder",
+      "duration": 743,
+      "status": "success"
+    }
+  ],
+  "summary": {
+    "taskId": "1777575057498",
+    "startTime": 1777575057505,
+    "endTime": 1777575146755,
+    "totalDuration": 89250,
+    "totalTokens": 72886,
+    "agentsUsed": [
+      "router",
+      "coder"
+    ],
+    "toolsCalled": 13,
+    "errors": 0,
+    "eventCount": 16
+  }
+}

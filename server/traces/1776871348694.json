@@ -1,0 +1,68 @@
+{
+  "taskId": "1776871348694",
+  "createdAt": 1776871348701,
+  "events": [
+    {
+      "id": "te-1776871348694-0001",
+      "sessionId": "1776871348694",
+      "timestamp": 1776871348702,
+      "event": "task.started",
+      "data": {
+        "prompt": "I want to create a habit tracker app that has a friends section aswell"
+      },
+      "status": "info"
+    },
+    {
+      "id": "te-1776871348694-0002",
+      "sessionId": "1776871348694",
+      "timestamp": 1776871352767,
+      "event": "agent.router.completed",
+      "data": {
+        "messages": 1,
+        "toolCalls": 1
+      },
+      "agentId": "router",
+      "duration": 4062,
+      "tokens": 505,
+      "status": "success"
+    },
+    {
+      "id": "te-1776871348694-0003",
+      "sessionId": "1776871348694",
+      "timestamp": 1776871352768,
+      "event": "tool.route_decision",
+      "data": {
+        "input": {
+          "prompt": "I want to create a habit tracker app that has a friends section aswell"
+        },
+        "output": "planner"
+      },
+      "agentId": "router",
+      "duration": 12,
+      "status": "success"
+    },
+    {
+      "id": "te-1776871348694-0004",
+      "sessionId": "1776871348694",
+      "timestamp": 1776871426917,
+      "event": "task.error",
+      "data": {
+        "error": "Error: 400 invalid request body"
+      },
+      "status": "error"
+    }
+  ],
+  "summary": {
+    "taskId": "1776871348694",
+    "startTime": 1776871348701,
+    "endTime": 1776871426920,
+    "totalDuration": 78219,
+    "totalTokens": 505,
+    "agentsUsed": [
+      "router"
+    ],
+    "toolsCalled": 1,
+    "errors": 1,
+    "eventCount": 4
+  }
+}
